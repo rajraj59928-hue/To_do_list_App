@@ -32,10 +32,7 @@ ToDo-List-App/
 ## How to Run
 
 1. Clone the repository:
-
-   ```
-   git clone https://github.com/your-username/ToDo-List-App.git
-   ```
+   git clone https://github.com/rajraj59928-hue/ToDo-List-App.git
 2. Open the project folder.
 3. Run the following command:
    python todo.py
